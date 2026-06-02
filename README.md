@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Anjum Fatima 👋
 
-<!--
-**anjumfatima0278-cpu/anjumfatima0278-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💊 Pharm-D 4th Year Student
 
-Here are some ideas to get you started:
+🩺 Healthcare AI Builder
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Building AI-powered solutions for medication safety, prescription intelligence, and clinical decision support.
+
+## 🔬 Current Focus
+
+* Healthcare AI
+* Drug Safety
+* Clinical Informatics
+* Prescription Analysis
+* Digital Health Innovation
+
+## 🚀 Featured Project
+
+### MedCheck AI
+
+An AI-powered clinical drug interaction checker designed to improve medication safety and healthcare learning.
+
+**Features**
+
+* Drug Interaction Detection
+* Severity Alerts
+* Fast AI-Powered Analysis
+* Healthcare Learning Support
+
+## 🛠 Skills
+
+* Pharmacology
+* Clinical Pharmacy
+* Drug Safety
+* Healthcare AI
+* Prompt Engineering
+* Clinical Decision Support
+
+## 🎯 Mission
+
+To build innovative healthcare AI tools that make medication use safer and improve patient outcomes.
+
+## 📫 Connect With Me
+
+* LinkedIn: linkedin.com/in/anjum-fatima-b467aa263
+* Email: [anjumfatima0278@gmail.com](mailto:anjumfatima0278@gmail.com)
